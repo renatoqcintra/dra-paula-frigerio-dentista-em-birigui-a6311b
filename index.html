@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dra. Paula Frigério - Dentista em Birigui</title>
+<meta name="description" content="Dra. Paula Frigério - Dentista em Birigui — Cirurgião dentista — em Centro, Birigui — nota 5,0">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%23f6f8f5%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2256%25%22%20text-anchor%3D%22middle%22%20font-family%3D%22serif%22%20font-size%3D%2234%22%20fill%3D%22%2317332f%22%3EDP%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+:root{ --bg:#f6f8f5; --fg:#17332f; --muted:#4f6660; --line:#d3dfd6; --sage:#6b8b7e; --deep:#0e2522; --display:'Newsreader', Georgia, serif; --body:'Manrope', system-ui, sans-serif; }
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);line-height:1.55}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px}
+header{padding:32px 0;display:flex;justify-content:space-between;align-items:center}
+header .brand{font-family:var(--display);font-size:1.5rem;color:var(--deep)}
+nav a{color:var(--fg);text-decoration:none;margin-left:18px;font-weight:500;font-size:.95rem}
+.hero{padding:80px 0;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+@media (max-width:860px){.hero{grid-template-columns:1fr;padding:48px 0;gap:32px}}
+.eyebrow{display:inline-block;color:var(--sage);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:18px;font-weight:600}
+h1{font-family:var(--display);font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.05;margin:0 0 22px;color:var(--deep);font-weight:500}
+.name-long{font-size:clamp(1.8rem,4vw,2.8rem)}
+.intro{font-size:1.1rem;color:var(--muted);max-width:46ch;margin:0 0 26px}
+.btn{display:inline-block;padding:14px 26px;background:var(--deep);color:#fff;border-radius:0;text-decoration:none;font-weight:600;border:none;cursor:pointer;font-size:1rem;letter-spacing:.03em}
+.hero-photo,.hero-fallback{border-radius:0 0 64px 0;background:#d3dfd6;aspect-ratio:1/1;overflow:hidden}
+.hero-fallback{display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:5rem;color:var(--sage)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.proof{margin-top:18px;color:var(--sage);font-size:.95rem}
+.proof strong{color:var(--deep);font-weight:700}
+section{padding:80px 0;border-top:1px solid var(--line)}
+section h2{font-family:var(--display);font-size:2.4rem;margin:0 0 28px;color:var(--deep);font-weight:500}
+.services{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border-top:1px solid var(--line)}
+.services li{padding:32px 24px;border-bottom:1px solid var(--line)}
+.services li strong{display:block;font-family:var(--display);font-size:1.3rem;margin-bottom:6px;color:var(--deep)}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.steps li{padding:0}
+.steps li .num{display:block;font-family:var(--display);font-size:2.5rem;color:var(--sage);margin-bottom:6px}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.review{padding:24px;border-left:3px solid var(--sage);background:rgba(255,255,255,.5)}
+.review-head{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.avatar{width:42px;height:42px;border-radius:50%;background:var(--sage);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-family:var(--display)}
+.review-head strong{display:block}
+.review-head .when,.review-head .rating{display:block;color:var(--muted);font-size:.85rem}
+.review blockquote{margin:0;white-space:pre-line}
+.hours{width:100%;border-collapse:collapse}
+.hours tr{border-bottom:1px solid var(--line)}
+.hours th,.hours td{text-align:left;padding:14px 12px;font-weight:400}
+.hours tr.is-today th{color:var(--sage);font-weight:700}
+.hours tr.is-closed{color:var(--muted)}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{padding:6px 14px;border:1px solid var(--line);border-radius:0;font-size:.85rem}
+.faq-item{padding:18px 0;border-bottom:1px solid var(--line)}
+.faq-item summary{cursor:pointer;font-family:var(--display);font-size:1.15rem;color:var(--deep);font-weight:500}
+.faq-item p{margin:12px 0 0;color:var(--muted)}
+.cta{padding:96px 0;text-align:center;background:var(--deep);color:#fff;border-top:none}
+.cta h2{font-family:var(--display);color:#fff;font-weight:500}
+.cta .btn{background:var(--sage);color:#fff}
+footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+</style>
+
+<style id="gm-extra-style">
+:root {
+  --g-bg: #f6f8f5;
+  --g-ink: #17332f;
+  --g-muted: color-mix(in srgb, #17332f 50%, #f6f8f5);
+  --g-line: color-mix(in srgb, #17332f 12%, #f6f8f5);
+  --g-card: color-mix(in srgb, #f6f8f5 70%, #17332f 4%);
+  --sans: 'Newsreader', 'Manrope', system-ui, sans-serif;
+  --serif: 'Newsreader', Georgia, serif;
+}
+.gmx { font-family: var(--sans); width: min(1180px, calc(100% - 80px)); margin: 64px auto; }
+img { max-width: 100%; }
+.hero > * { min-width: 0; }
+@media (max-width: 860px) { .gmx { width: calc(100% - 48px); } }
+@media (max-width: 600px) { .gmx { width: calc(100% - 32px); } }
+.gmx h2 { font-family: var(--serif); font-size: 2rem; margin: 0 0 8px; color: var(--g-ink); }
+.gmx .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 12px; color: var(--g-muted); margin-bottom: 6px; }
+.gmx .lead { color: var(--g-muted); margin: 0 0 24px; max-width: 64ch; }
+.gmx-gallery .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+@media (max-width: 600px) { .gmx-gallery .grid { grid-template-columns: 1fr; } }
+.gmx-shot { margin: 0; background: var(--g-card); border: 1px solid var(--g-line); border-radius: 14px; overflow: hidden; }
+.gmx-shot:first-child { grid-column: span 2; }
+@media (max-width: 600px) { .gmx-shot:first-child { grid-column: auto; } }
+.gmx-shot img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.gmx-shot:hover img { transform: scale(1.035); }
+.gmx-shot figcaption { padding: 8px 12px; font-size: 13px; color: var(--g-muted); }
+.gmx-data .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 760px) { .gmx-data .cards { grid-template-columns: 1fr; } }
+.gmx-card { padding: 16px; border: 1px solid var(--g-line); border-radius: 14px; background: var(--g-card); min-width: 0; overflow-wrap: anywhere; }
+.gmx-card-wide { grid-column: span 2; }
+@media (max-width: 760px) { .gmx-card-wide { grid-column: auto; } }
+.gmx-card h3 { font-family: var(--serif); margin: 0 0 10px; font-size: 1.1rem; }
+.gmx-card p, .gmx-card li { font-size: 14px; color: var(--g-ink); }
+.gmx-card ul { padding-left: 18px; margin: 6px 0; }
+.gmx-rating { display: flex; align-items: baseline; gap: 8px; font-family: var(--serif); }
+.gmx-rating .num { font-size: 2.4rem; font-weight: 700; }
+.gmx-rating .stars { color: var(--g-muted); }
+.gmx-bars { display: grid; grid-template-columns: 60px 1fr 40px; align-items: center; gap: 8px; margin-top: 6px; font-size: 13px; }
+.gmx-bars .bar { height: 8px; background: var(--g-line); border-radius: 4px; overflow: hidden; }
+.gmx-bars .bar > i { display: block; height: 100%; background: var(--g-ink); }
+.gmx-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; list-style: none; }
+.gmx-chips li { padding: 4px 10px; border: 1px solid var(--g-line); border-radius: 999px; font-size: 12px; }
+.gmx-attrib { margin-top: 18px; font-size: 12px; color: var(--g-muted); }
+.gmx-more { margin-top: 18px; border: 1px solid var(--g-line); border-radius: 14px; padding: 14px 18px; background: var(--g-card); }
+.gmx-more summary { cursor: pointer; color: var(--g-ink); font-size: 14px; }
+.gmx-more .grid { margin-top: 14px; }
+details.gmx-technical { font-size: 12px; color: var(--g-muted); }
+details.gmx-technical summary { cursor: pointer; padding: 8px 0; }
+.gmx-btns a { display: inline-block; margin-right: 8px; margin-top: 6px; padding: 6px 10px; border: 1px solid var(--g-line); border-radius: 999px; text-decoration: none; color: var(--g-ink); font-size: 12px; }
+@media (max-width: 640px) {
+  header { flex-wrap: wrap; align-items: flex-start; gap: 8px 16px; }
+  header nav { width: 100%; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  header nav a { margin-left: 0; }
+}
+</style></head>
+<body>
+<div class="wrap">
+<header><div class="brand">Dra. Paula Frigério - Dentista em Birigui</div><nav><a href="#sobre">Sobre</a><a href="#especialidades">Especialidades</a><a href="#avaliacoes">Avaliacoes</a><a href="#faq">FAQ</a></nav></header>
+
+<section class="hero">
+  <div>
+    <span class="eyebrow">Clinica · Centro, Birigui</span>
+    <h1 class="long">Dra. Paula Frigério - Dentista em Birigui: atendimento cuidadoso, do planejamento ao pos-operatorio</h1>
+    <p class="intro">Em Centro, Birigui, avaliacao completa e plano por escrito.</p>
+    <a href="#contato" class="btn">Agendar consulta</a>
+    <p class="proof"><strong>5,0</strong> com 41 avaliacoes no Google</p>
+  </div>
+  <div><img class="hero-photo" src="assets/foto-1.jpg" alt="Dra. Paula Frigério - Dentista em Birigui" loading="eager" decoding="async"></div>
+</section>
+
+<section id="sobre"><h2>Sobre</h2><p class="intro">Em Centro, Birigui, avaliacao completa e plano por escrito.</p></section>
+
+<section id="especialidades"><h2>Especialidades</h2><ul class="services"><li><strong>Avaliacao</strong><span>Exame clinico, exames e plano detalhado.</span></li><li><strong>Limpeza e prevencao</strong><span>Profilaxia profissional e orientacao.</span></li><li><strong>Estetica</strong><span>Clareamento e lentes em porcelana.</span></li><li><strong>Urgencia</strong><span>Encaixe para dor e situacoes urgentes.</span></li></ul></section>
+
+<section id="passos"><h2>Como funciona</h2><ol class="steps"><li><span class="num">1</span><div class="step-body"><strong>Consulta</strong><div>Avaliacao e plano por escrito.</div></div></li><li><span class="num">2</span><div class="step-body"><strong>Procedimento</strong><div>Confortavel, com anestesia quando necessario.</div></div></li><li><span class="num">3</span><div class="step-body"><strong>Acompanhamento</strong><div>Retorno para revisao.</div></div></li></ol></section>
+
+<section id="avaliacoes"><h2>O que dizem os clientes</h2><div class="reviews"><figure class="review">
+      <div class="review-head"><span class="avatar">VS</span><div><strong>vinicius santos</strong><span class="when">5 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Fui muito bem atendido durante todo o meu tratamento. Precisei realizar um canal e uma restauração complexa, e o resultado foi excelente. A Dra. Paula é super atenciosa, explicou detalhadamente cada etapa do procedimento e resolveu meu problema com total profissionalismo. Recomendo de olhos fechados!</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">AV</span><div><strong>adriana vitorino</strong><span class="when">5 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Ola, minha experiência foi ótima, atendimento de primeira, ate pq procuro trabalho de confiança. Por isso que agradeço pelo atendimento pq foi ótimo.<br>Grata;<br>Adriana</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">RP</span><div><strong>Rosa Polatto</strong><span class="when">5 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Ótima profissional,  caprichosa, perfeccionista, atenciosa com os clientes e sempre pronta a atender todas as intercorrências diárias!!!! Profissional exemplar .</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">AM</span><div><strong>Alessandro Maiao</strong><span class="when">4 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Excelente dentista , atendimento impecável, e fiquei super satisfeito com todos os procedimentos realizados por esta profissional!! Super recomendo</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">AR</span><div><strong>Andressa Rodrigues</strong><span class="when">11 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Excelente profissional! Muito atenciosa, explica tudo com calma e passa muita tranquilidade durante o atendimento. Muito cuidadosa no pós atendimento também, com uma preocupação real do meu bem estar. Da pra sentir que ama o que faz. Recomendo de olhos fechados!</blockquote>
+    </figure></div></section>
+
+<section id="horarios"><h2>Horarios</h2><table class="hours">
+    <tbody><tr class=" "><th>Segunda</th><td>07:30–19:30</td></tr><tr class=" "><th>Terca</th><td>07:30–19:30</td></tr><tr class=" "><th>Quarta</th><td>07:30–19:30</td></tr><tr class=" "><th>Quinta</th><td>07:30–19:30</td></tr><tr class=" "><th>Sexta</th><td>07:30–19:30</td></tr><tr class=" "><th>Sabado</th><td>07:30–15:00</td></tr><tr class="is-today is-closed"><th>Domingo <em>hoje</em></th><td>Fechado</td></tr></tbody>
+  </table></section>
+
+<section id="comodidades"><h2>Comodidades</h2><ul class="chips"><li>Assento com acessibilidade para pessoas em cadeira de rodas</li><li>Banheiro com acessibilidade para pessoas em cadeira de rodas</li><li>Entrada com acessibilidade para pessoas em cadeira de rodas</li><li>Estacionamento com acessibilidade para pessoas em cadeira de rodas</li></ul></section>
+
+<section id="faq"><h2>Perguntas frequentes</h2><details class="faq-item"><summary>Atende emergencia?</summary><p>Sim, com encaixe para dor e urgencia.</p></details><details class="faq-item"><summary>Aceita convenio?</summary><p>Consulte os convenios atendidos.</p></details><details class="faq-item"><summary>Primeira consulta cobra?</summary><p>Consulte a politica de atendimento.</p></details></section>
+
+<main></main>
+
+    <section class="gmx gmx-gallery" id="fotos">
+      <div class="kicker">Google Maps · 4 fotos</div>
+      <h2>Fotos publicas do Dra. Paula Frigério - Dentista em Birigui no Google Maps</h2>
+      <p class="lead">Capa, fotos do perfil e fotos anexadas as avaliacoes, como estao no Google.</p>
+      <details class="gmx-more"><summary>Ver as 4 fotos publicas</summary><div class="grid">
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AL4_8WiZ2FhysnYDKJsL_PN8fVdrtg7NUcapKRSF8rU_CRgQp14XL6VmyyZ3KO2gK7xP0KUwl4pbtizhyS-vWZJhaqw8BlrjWDHV9RXef9Fajfwcc2o6ed9nAQwI-8yNIBEKDWQToEulLya5MDCS=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-1.jpg" alt="Dra. Paula Frigério - Dentista em Birigui — Foto publica (destaque)" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto principal do Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/a-/ALV-UjV8jcyz28dScgnjt-feKFanW47Le7qZfPnkS_Rd4_miHP99Wf-mVg=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-2.jpg" alt="Dra. Paula Frigério - Dentista em Birigui — Foto de vinicius santos no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de vinicius santos no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/a/ACg8ocKY9k-ZHfxp_wrE61be9X2QFnREqmcvdI50mkGobzgXbpZxctT2=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-3.png" alt="Dra. Paula Frigério - Dentista em Birigui — Foto de adriana vitorino no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de adriana vitorino no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/a/ACg8ocKuuI2THxRmypat3oejZAKqcP4MPCanB2iq7rl9wlWd1kBL=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-4.png" alt="Dra. Paula Frigério - Dentista em Birigui — Foto de Rosa Polatto no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Rosa Polatto no Google Maps</figcaption>
+          </figure></div></details>
+      <p class="gmx-attrib">Atribuicao: fotos publicas do Google Maps. Clique para abrir em tamanho maior.</p>
+    </section>
+    <section class="gmx gmx-data" id="ficha-google">
+      <div class="kicker">Ficha publica do Google Maps</div>
+      <h2>Informacoes verificadas no Google</h2>
+      <p class="lead">O que o Google mostra quando alguem pesquisa por este negocio. A ficha e parte do site.</p>
+      <div class="cards">
+      <div class="gmx-card gmx-card-wide">
+        <h3>Localizacao</h3>
+        <p>R. Anhanguera, 604, Centro, Birigui - São Paulo, 16200-067</p>
+        <p><strong>Plus Code:</strong> PM44+3Q Centro, Birigui - SP</p>
+        <p><strong>Coordenadas:</strong> -21.2948545, -50.3430561</p>
+        <div class="gmx-btns">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=-21.2948545,-50.3430561" target="_blank" rel="noopener">Tracar rota</a>
+          <a href="https://www.google.com/maps/place/Dra.+Paula+Frig%C3%A9rio+-+Dentista+em+Birigui/@-21.29085,-50.34144,13z/data=!4m6!3m5!1s0x9496155efdbe850b:0x7b5d5d127b2f5b7b!8m2!3d-21.2948545!4d-50.3430561!16s%2Fg%2F11x6y0lxsl?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Abrir no Google Maps</a>
+          
+        </div>
+      </div>
+      <div class="gmx-card">
+        <h3>Contato</h3>
+        <p><strong>Telefone:</strong> <a href="tel:18996939044">(18) 99693-9044</a></p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/5518996939044" target="_blank" rel="noopener">(18) 99693-9044</a></p>
+        
+        <p><strong>Site:</strong> <a href="https://www.instagram.com/dra.paulafrigerio?igsh=MWc0Ynk2bXRlY2x5Zw==" target="_blank" rel="noopener">https://www.instagram.com/dra.paulafrigerio?igsh=MWc0Ynk2bXRlY2x5Zw==</a></p>
+      </div>
+      <div class="gmx-card">
+        <h3>Categorias no Google</h3>
+        <ul><li>Cirurgião dentista</li></ul>
+      </div>
+      <div class="gmx-card gmx-card-wide">
+        <h3>Horarios da semana</h3>
+        <table style="width:100%;border-collapse:collapse">
+          <tbody><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Segunda</th><td style="padding:6px 8px;color:var(--g-ink)">07:30–19:30</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Terca</th><td style="padding:6px 8px;color:var(--g-ink)">07:30–19:30</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Quarta</th><td style="padding:6px 8px;color:var(--g-ink)">07:30–19:30</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Quinta</th><td style="padding:6px 8px;color:var(--g-ink)">07:30–19:30</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Sexta</th><td style="padding:6px 8px;color:var(--g-ink)">07:30–19:30</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Sabado</th><td style="padding:6px 8px;color:var(--g-ink)">07:30–15:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Domingo (hoje)</th><td style="padding:6px 8px;color:var(--g-muted)">Fechado</td></tr></tbody>
+        </table>
+      </div>
+      <div class="gmx-card">
+        <h3>Reputacao no Google</h3>
+        <div class="gmx-rating"><span class="num">5,0</span><span class="stars">★★★★★</span></div>
+        <p>41 avaliacoes</p>
+        
+          <div class="gmx-bars"><span>5★</span><span class="bar"><i style="width:100%"></i></span><span style="text-align:right;color:var(--g-muted)">100%</span></div>
+        
+          <div class="gmx-bars"><span>4★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+          <div class="gmx-bars"><span>3★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+          <div class="gmx-bars"><span>2★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+          <div class="gmx-bars"><span>1★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+        <p><a href="https://www.google.com/maps/place/Dra.+Paula+Frig%C3%A9rio+-+Dentista+em+Birigui/@-21.29085,-50.34144,13z/data=!4m6!3m5!1s0x9496155efdbe850b:0x7b5d5d127b2f5b7b!8m2!3d-21.2948545!4d-50.3430561!16s%2Fg%2F11x6y0lxsl?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Ler todas as avaliacoes</a></p>
+      </div>
+      <div class="gmx-card">
+        <h3>Comodidades e servicos</h3>
+        <ul class="gmx-chips"><li>Assento com acessibilidade para pessoas em cadeira de rodas</li><li>Banheiro com acessibilidade para pessoas em cadeira de rodas</li><li>Entrada com acessibilidade para pessoas em cadeira de rodas</li><li>Estacionamento com acessibilidade para pessoas em cadeira de rodas</li></ul>
+      </div>
+    <div class="gmx-card gmx-card-wide">
+      <details class="gmx-technical">
+        <summary>Dados tecnicos do perfil</summary>
+        <p><strong>Place ID:</strong> ChIJC4W-_V4VlpQRe1svexJdXXs<br><strong>CID:</strong> 8889363573456722811<br><strong>Data ID:</strong> 0x9496155efdbe850b:0x7b5d5d127b2f5b7b<br><strong>Fuso:</strong> America/Sao_Paulo<br><strong>Proprietario:</strong> Dra. Paula Frigério - Dentista em Birigui (proprietário)</p>
+      </details>
+    </div></div>
+      <p class="gmx-attrib">Fonte: perfil publico no Google Maps, consultado em 20/12/2026.</p>
+    </section><section class="cta" id="contato"><h2>Agendar consulta</h2><a href="https://wa.me/5518996939044" class="btn">Agendar consulta</a></section>
+<footer><div>© 2026 Dra. Paula Frigério - Dentista em Birigui — Centro, Birigui</div><div><a href="https://www.google.com/maps/place/Dra.+Paula+Frig%C3%A9rio+-+Dentista+em+Birigui/@-21.29085,-50.34144,13z/data=!4m6!3m5!1s0x9496155efdbe850b:0x7b5d5d127b2f5b7b!8m2!3d-21.2948545!4d-50.3430561!16s%2Fg%2F11x6y0lxsl?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" style="color:inherit">Ver no Google Maps</a></div></footer>
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Dra. Paula Frigério - Dentista em Birigui","telephone":"(18) 99693-9044","address":{"@type":"PostalAddress","streetAddress":"R. Anhanguera, 604","addressLocality":"Birigui","addressRegion":"São Paulo","postalCode":"16200-067","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":5,"reviewCount":41},"image":["assets/foto-1.jpg","assets/foto-2.jpg","assets/foto-3.png","assets/foto-4.png"],"geo":{"@type":"GeoCoordinates","latitude":-21.2948545,"longitude":-50.3430561},"sameAs":["https://www.google.com/maps/place/Dra.+Paula+Frig%C3%A9rio+-+Dentista+em+Birigui/@-21.29085,-50.34144,13z/data=!4m6!3m5!1s0x9496155efdbe850b:0x7b5d5d127b2f5b7b!8m2!3d-21.2948545!4d-50.3430561!16s%2Fg%2F11x6y0lxsl?hl=pt&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D","https://www.instagram.com/dra.paulafrigerio?igsh=MWc0Ynk2bXRlY2x5Zw=="],"hasMap":"https://www.google.com/maps/place/Dra.+Paula+Frig%C3%A9rio+-+Dentista+em+Birigui/@-21.29085,-50.34144,13z/data=!4m6!3m5!1s0x9496155efdbe850b:0x7b5d5d127b2f5b7b!8m2!3d-21.2948545!4d-50.3430561!16s%2Fg%2F11x6y0lxsl?hl=pt&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D","identifier":"ChIJC4W-_V4VlpQRe1svexJdXXs / 8889363573456722811 / 0x9496155efdbe850b:0x7b5d5d127b2f5b7b","knowsAbout":["Cirurgião dentista"],"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Acessibilidade: Assento com acessibilidade para pessoas em cadeira de rodas","value":true},{"@type":"LocationFeatureSpecification","name":"Acessibilidade: Banheiro com acessibilidade para pessoas em cadeira de rodas","value":true},{"@type":"LocationFeatureSpecification","name":"Acessibilidade: Entrada com acessibilidade para pessoas em cadeira de rodas","value":true},{"@type":"LocationFeatureSpecification","name":"Acessibilidade: Estacionamento com acessibilidade para pessoas em cadeira de rodas","value":true}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"07:30","closes":"19:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Tuesday","opens":"07:30","closes":"19:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Wednesday","opens":"07:30","closes":"19:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"07:30","closes":"19:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"07:30","closes":"19:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"07:30","closes":"15:00"}],"review":[{"@type":"Review","author":{"@type":"Person","name":"vinicius santos"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Fui muito bem atendido durante todo o meu tratamento. Precisei realizar um canal e uma restauração complexa, e o resultado foi excelente. A Dra. Paula é super atenciosa, explicou detalhadamente cada etapa do procedimento e resolveu meu problema com total profissionalismo. Recomendo de olhos fechados!","datePublished":"2026-07-06T20:25:47.322454Z"},{"@type":"Review","author":{"@type":"Person","name":"adriana vitorino"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Ola, minha experiência foi ótima, atendimento de primeira, ate pq procuro trabalho de confiança. Por isso que agradeço pelo atendimento pq foi ótimo.\nGrata;\nAdriana","datePublished":"2026-07-10T13:28:37.802427Z"},{"@type":"Review","author":{"@type":"Person","name":"Rosa Polatto"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Ótima profissional,  caprichosa, perfeccionista, atenciosa com os clientes e sempre pronta a atender todas as intercorrências diárias!!!! Profissional exemplar .","datePublished":"2026-07-06T17:57:05.171094Z"},{"@type":"Review","author":{"@type":"Person","name":"Alessandro Maiao"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Excelente dentista , atendimento impecável, e fiquei super satisfeito com todos os procedimentos realizados por esta profissional!! Super recomendo","datePublished":"2026-07-27T15:33:10.941258Z"},{"@type":"Review","author":{"@type":"Person","name":"Andressa Rodrigues"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Excelente profissional! Muito atenciosa, explica tudo com calma e passa muita tranquilidade durante o atendimento. Muito cuidadosa no pós atendimento também, com uma preocupação real do meu bem estar. Da pra sentir que ama o que faz. Recomendo de olhos fechados!","datePublished":"2026-01-08T16:34:27.900997Z"}]}</script>
+</body>
+</html>
